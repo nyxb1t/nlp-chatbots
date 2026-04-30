@@ -35,7 +35,7 @@ A collection of NLP chatbot projects built using Python and Hugging Face Transfo
 ## How to Run
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/nlp-chatbots.git
+   git clone https://github.com/nyxb1t/nlp-chatbots.git
 
 2. Install dependencies:
    ```bash
